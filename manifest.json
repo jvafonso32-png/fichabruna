@@ -1,11 +1,11 @@
 {
   "name": "Controle de Treino - Bruna",
-  "short_name": "Treino",
-  "description": "Acompanhamento de cargas, séries, RIR e progressão para musculação feminina com foco em hipertrofia.",
+  "short_name": "Treino Bruna",
+  "description": "Acompanhamento de cargas, séries, RIR e progressão feminina com foco em hipertrofia.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#193e43",
-  "theme_color": "#193e43",
+  "background_color": "#040914",
+  "theme_color": "#040914",
   "orientation": "portrait-primary",
   "icons": [
     {

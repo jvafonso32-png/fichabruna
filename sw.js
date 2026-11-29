@@ -1,5 +1,5 @@
 // Service Worker - Ficha Bruna (Força limpeza total de cache antigo e atualização imediata no iOS)
-const CACHE_NAME = 'fichabruna-v4.2-workout-update';
+const CACHE_NAME = 'fichabruna-v4.3-cruzeiro-blue';
 const PRECACHE_ASSETS = [
   './',
   'manifest.json',

@@ -1,33 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
+    <!-- Gradiente Fundo Azul Cruzeiro -->
     <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#193e43" />
-      <stop offset="100%" stop-color="#0f2528" />
+      <stop offset="0%" stop-color="#0a1e3f" />
+      <stop offset="50%" stop-color="#002244" />
+      <stop offset="100%" stop-color="#040b17" />
+    </linearGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#b8d5ff" />
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f59e0b" />
-      <stop offset="100%" stop-color="#d97706" />
+      <stop offset="0%" stop-color="#2d7eff" />
+      <stop offset="100%" stop-color="#0056b3" />
     </linearGradient>
   </defs>
+  <!-- Card Base -->
   <rect width="512" height="512" rx="115" fill="url(#grad)" />
-  <!-- Dumbbell Icon -->
-  <g transform="translate(100, 110) scale(0.6)">
-    <!-- Central bar -->
-    <rect x="180" y="235" width="160" height="50" rx="8" fill="#edf6f4" opacity="0.95" />
-    <!-- Center knurling marks -->
-    <line x1="230" y1="235" x2="230" y2="285" stroke="#193e43" stroke-width="4" stroke-dasharray="6,4" />
-    <line x1="260" y1="235" x2="260" y2="285" stroke="#193e43" stroke-width="4" stroke-dasharray="6,4" />
-    <line x1="290" y1="235" x2="290" y2="285" stroke="#193e43" stroke-width="4" stroke-dasharray="6,4" />
-    <!-- Left plates -->
-    <rect x="120" y="160" width="45" height="200" rx="14" fill="url(#accentGrad)" />
-    <rect x="75" y="195" width="35" height="130" rx="10" fill="#edf6f4" />
-    <rect x="40" y="230" width="25" height="60" rx="6" fill="#9fccc5" />
-    <!-- Right plates -->
-    <rect x="355" y="160" width="45" height="200" rx="14" fill="url(#accentGrad)" />
-    <rect x="410" y="195" width="35" height="130" rx="10" fill="#edf6f4" />
-    <rect x="455" y="230" width="25" height="60" rx="6" fill="#9fccc5" />
+  <rect width="504" height="504" x="4" y="4" rx="111" fill="none" stroke="rgba(45, 126, 255, 0.35)" stroke-width="4" />
+
+  <!-- Constelação Cruzeiro do Sul (Estrelas do Cruzeiro) -->
+  <!-- Alfa Crucis (Estrela de Baixo) -->
+  <polygon points="256,155 260,165 272,165 262,172 265,183 256,176 247,183 250,172 240,165 252,165" fill="#ffffff" opacity="0.95" />
+  <!-- Beta Crucis (Braço Esquerdo) -->
+  <polygon points="195,120 198,128 207,128 200,133 202,141 195,136 188,141 190,133 183,128 192,128" fill="#ffffff" opacity="0.95" />
+  <!-- Gama Crucis (Estrela do Topo) -->
+  <polygon points="256,65 259,73 268,73 261,78 263,86 256,81 249,86 251,78 244,73 253,73" fill="#ffffff" opacity="0.95" />
+  <!-- Delta Crucis (Braço Direito) -->
+  <polygon points="317,110 320,118 329,118 322,123 324,131 317,126 310,131 312,123 305,118 314,118" fill="#ffffff" opacity="0.95" />
+  <!-- Epsilon Crucis (Intrometida) -->
+  <polygon points="282,130 284,135 290,135 285,139 287,144 282,141 277,144 279,139 274,135 280,135" fill="#ffffff" opacity="0.85" />
+
+  <!-- Ícone de Halter / Treino no Centro -->
+  <g transform="translate(100, 165) scale(0.61)">
+    <!-- Barra central -->
+    <rect x="180" y="235" width="152" height="42" rx="8" fill="#ffffff" opacity="0.95" />
+    <line x1="225" y1="235" x2="225" y2="277" stroke="#003366" stroke-width="4" stroke-dasharray="6,4" />
+    <line x1="256" y1="235" x2="256" y2="277" stroke="#003366" stroke-width="4" stroke-dasharray="6,4" />
+    <line x1="287" y1="235" x2="287" y2="277" stroke="#003366" stroke-width="4" stroke-dasharray="6,4" />
+    <!-- Anilhas Esquerda -->
+    <rect x="120" y="165" width="46" height="182" rx="14" fill="url(#accentGrad)" />
+    <rect x="75" y="195" width="36" height="122" rx="10" fill="#ffffff" />
+    <rect x="42" y="225" width="24" height="62" rx="6" fill="#8bbbff" />
+    <!-- Anilhas Direita -->
+    <rect x="346" y="165" width="46" height="182" rx="14" fill="url(#accentGrad)" />
+    <rect x="401" y="195" width="36" height="122" rx="10" fill="#ffffff" />
+    <rect x="446" y="225" width="24" height="62" rx="6" fill="#8bbbff" />
   </g>
-  <!-- Text / Monogram -->
-  <text x="256" y="440" font-family="-apple-system, system-ui, sans-serif" font-size="64" font-weight="800" fill="#edf6f4" text-anchor="middle" letter-spacing="4">TREINO</text>
-  <circle cx="256" cy="385" r="8" fill="#f59e0b" />
+
+  <!-- Tipografia estilo Apple -->
+  <text x="256" y="442" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="52" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="5">BRUNA</text>
+  <text x="256" y="475" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700" fill="#2d7eff" text-anchor="middle" letter-spacing="3">TREINO · CRUZEIRO</text>
 </svg>
