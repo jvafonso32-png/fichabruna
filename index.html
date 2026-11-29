@@ -655,7 +655,7 @@
           <div class="logo">B</div>
           <div class="brandText">
             <h1>Controle de Treino</h1>
-            <span class="brandSub">Hipertrofia · Mulher 27 anos · v4.1</span>
+            <span class="brandSub">Hipertrofia · Mulher 27 anos · v4.2</span>
           </div>
         </div>
         <div class="topActions">
@@ -718,7 +718,7 @@
         title: "Quadríceps + panturrilhas",
         goal: "Progressão nos movimentos de pernas e panturrilha",
         exercises: [
-          ["Agachamento livre com barra", "3 x 8", "2-3 min", 150],
+          ["Agachamento guiado (Smith)", "3 x 8", "2-3 min", 150],
           ["Leg press 45°", "3 x 8", "2-3 min", 150],
           ["Cadeira extensora", "3 x 8", "90-120 s", 100],
           ["Panturrilha em pé no hack", "3 x 8", "90-120 s", 100]
@@ -732,6 +732,7 @@
         exercises: [
           ["Supino normal com barra", "3 x 8", "2-3 min", 150],
           ["Supino inclinado", "3 x 8", "2-3 min", 150],
+          ["Crucifixo com halteres", "3 x 8", "90 s", 90],
           ["Extensão de halter acima da cabeça", "3 x 8", "90-120 s", 100],
           ["Tríceps na polia com corda", "3 x 8", "90-120 s", 100],
           ["Elevação lateral com halteres", "3 x 8", "90 s", 90]
@@ -746,7 +747,8 @@
           ["Stiff com barra", "3 x 8", "2-3 min", 150],
           ["Cadeira flexora", "3 x 8", "90-120 s", 100],
           ["Panturrilha em pé no hack", "3 x 8", "90-120 s", 100],
-          ["Abdominal supra no solo com pés altos", "3 x 8", "60-90 s", 75]
+          ["Abdominal supra no solo com pés altos", "3 x 8", "60-90 s", 75],
+          ["Abdominal tradicional no solo", "3 x 8", "60-90 s", 75]
         ]
       },
       D: {
@@ -769,7 +771,9 @@
         goal: "Glúteos e segundo estímulo direto de tríceps (prioridade)",
         exercises: [
           ["Elevação pélvica na máquina", "3 x 8", "2-3 min", 150],
-          ["Agachamento búlgaro", "3 x 8 por perna", "2-3 min", 150],
+          ["Agachamento sumô", "3 x 8", "2-3 min", 150],
+          ["Stiff com barra", "3 x 8", "2-3 min", 150],
+          ["Glúteo coice na polia", "3 x 8 por perna", "90-120 s", 100],
           ["Abdução de quadril na máquina", "3 x 8", "90-120 s", 100],
           ["Tríceps testa com corda", "3 x 8", "90-120 s", 100],
           ["Desenvolvimento Arnold sentado", "3 x 8", "2 min", 120]
@@ -1449,7 +1453,7 @@
     // Service Worker com Network-First (Força atualização imediata em celulares e descarta cache antigo)
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js?v=4.1").then(reg => {
+        navigator.serviceWorker.register("./sw.js?v=4.2").then(reg => {
           reg.update();
         }).catch(() => {});
       });
