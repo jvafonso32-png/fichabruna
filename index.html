@@ -655,7 +655,7 @@
           <div class="logo">B</div>
           <div class="brandText">
             <h1>Controle de Treino</h1>
-            <span class="brandSub">Hipertrofia · Mulher 27 anos · v4.3 · Cruzeiro</span>
+            <span class="brandSub">Hipertrofia · Mulher 27 anos · v4.4 · Cruzeiro</span>
           </div>
         </div>
         <div class="topActions">
@@ -735,7 +735,9 @@
           ["Crucifixo com halteres", "3 x 8", "90 s", 90],
           ["Extensão de halter acima da cabeça", "3 x 8", "90-120 s", 100],
           ["Tríceps na polia com corda", "3 x 8", "90-120 s", 100],
-          ["Elevação lateral com halteres", "3 x 8", "90 s", 90]
+          ["Elevação lateral com halteres", "3 x 8", "90 s", 90],
+          ["Cadeira abdutora", "3 x 8", "90-120 s", 100],
+          ["Cadeira adutora", "3 x 8", "90-120 s", 100]
         ]
       },
       C: {
@@ -1453,7 +1455,7 @@
     // Service Worker com Network-First (Força atualização imediata em celulares e descarta cache antigo)
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js?v=4.3").then(reg => {
+        navigator.serviceWorker.register("./sw.js?v=4.4").then(reg => {
           reg.update();
         }).catch(() => {});
       });
